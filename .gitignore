@@ -1,0 +1,25 @@
+# Local-first ARA agent — ignore OS, editor and tooling noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / tests
+node_modules/
+npm-debug.log*
+coverage/
+
+# Local exports and private dream journals
+*.local.md
+exports/
+private/
+
+# Build / Pages artifacts
+_site/
+dist/
